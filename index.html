@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arogya-Dynamic — AI-Powered Hospital Patient Assistance</title>
+    <meta name="description" content="Next-generation AI-powered hospital patient assistance platform for Indian healthcare. Smart check-in, dynamic journey, live navigation, and medical records.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Three.js for floor map -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="app-root">
+        
+        <!-- Sidebar Navigation -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <rect x="11" y="4" width="6" height="20" rx="2" fill="#0F766E"/>
+                        <rect x="4" y="11" width="20" height="6" rx="2" fill="#0F766E"/>
+                    </svg>
+                </div>
+                <span class="brand-text">Arogya<strong>Dynamic</strong></span>
+            </div>
+            
+            <nav class="sidebar-nav" id="sidebar-nav">
+                <button class="nav-item active" data-page="home">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Home</span>
+                </button>
+                <button class="nav-item" data-page="checkin">
+                    <i data-lucide="scan-line"></i>
+                    <span>Check-In</span>
+                </button>
+                <button class="nav-item" data-page="journey">
+                    <i data-lucide="route"></i>
+                    <span>Journey</span>
+                </button>
+                <button class="nav-item" data-page="navigate">
+                    <i data-lucide="map-pin"></i>
+                    <span>Navigate</span>
+                </button>
+                <button class="nav-item" data-page="records">
+                    <i data-lucide="file-text"></i>
+                    <span>Records</span>
+                </button>
+                <button class="nav-item" data-page="queue">
+                    <i data-lucide="users"></i>
+                    <span>Queue</span>
+                </button>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="lang-selector">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="hi">हि</button>
+                    <button class="lang-btn" data-lang="te">తె</button>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- Main Content Area -->
+        <div class="main-wrapper">
+            
+            <!-- Top Header -->
+            <header class="top-header">
+                <button class="menu-toggle" id="menu-toggle">
+                    <i data-lucide="menu"></i>
+                </button>
+                <div class="header-search">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Search departments, doctors, records..." id="header-search-input">
+                </div>
+                <div class="header-right">
+                    <button class="header-icon-btn" id="notifications-btn">
+                        <i data-lucide="bell"></i>
+                        <span class="notif-dot"></span>
+                    </button>
+                    <button class="header-icon-btn" id="ai-toggle-btn" title="AI Care Assistant">
+                        <i data-lucide="bot"></i>
+                    </button>
+                    <div class="user-avatar" id="user-avatar">
+                        <span>RS</span>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Page Content -->
+            <main id="page-content" class="page-content">
+                <!-- Pages injected here dynamically -->
+            </main>
+            
+        </div>
+        
+        <!-- AI Care Assistant Panel -->
+        <div id="ai-panel" class="ai-panel">
+            <div class="ai-panel-header">
+                <div class="ai-panel-title">
+                    <i data-lucide="bot"></i>
+                    <span>AI Care Assistant</span>
+                </div>
+                <button id="ai-panel-close" class="ai-panel-close">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <div id="ai-panel-messages" class="ai-panel-messages">
+                <!-- Messages injected here -->
+            </div>
+            <div class="ai-panel-input">
+                <input type="text" placeholder="Ask me anything..." id="ai-input">
+                <button id="ai-send-btn"><i data-lucide="send"></i></button>
+            </div>
+        </div>
+        
+        <!-- Consent Modal -->
+        <div id="consent-modal" class="modal-overlay" style="display:none;">
+            <div class="modal-card">
+                <div class="modal-header">
+                    <h3 id="consent-modal-title">Data Sharing Consent</h3>
+                    <button class="modal-close" id="consent-modal-close"><i data-lucide="x"></i></button>
+                </div>
+                <div id="consent-modal-body" class="modal-body"></div>
+                <div class="modal-footer">
+                    <button class="btn btn-outline" id="consent-deny">Deny</button>
+                    <button class="btn btn-primary" id="consent-allow">Allow Access</button>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

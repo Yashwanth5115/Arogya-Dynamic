@@ -1,0 +1,167 @@
+{
+  "en": {
+    "common": {
+      "hospital_name": "Arogya-Dynamic Hospital",
+      "loading": "Connecting to MCP Network...",
+      "success": "Success",
+      "error": "Error occurred",
+      "back": "Back",
+      "tab_home": "Home",
+      "tab_surface": "Care Surface"
+    },
+    "home": {
+      "title": "Hospital Management Dashboard",
+      "subtitle": "Central Kiosk Overview",
+      "welcome": "Welcome to the Arogya-Dynamic next-generation hospital network.",
+      "start_btn": "Go to Care Surface"
+    },
+    "scan": {
+      "title": "Welcome to Arogya-Dynamic",
+      "subtitle": "Liquid Care Surface Interface",
+      "instruction": "Scan your ABHA QR Code to begin your journey",
+      "simulate_btn": "Simulate QR Scan"
+    },
+    "triage": {
+      "title": "Patient Triage Profile",
+      "vitals": "Real-time Vitals",
+      "bp": "Blood Pressure",
+      "hr": "Heart Rate",
+      "temp": "Temperature",
+      "spo2": "SpO2",
+      "allergies": "Known Allergies",
+      "medications": "Current Medications",
+      "recommendation": "Agent Recommendation",
+      "proceed_btn": "Proceed to Navigation"
+    },
+    "navigate": {
+      "title": "Hospital Navigation",
+      "select_dest": "Select Destination",
+      "current_loc": "Current Location: Entrance",
+      "floor_0": "Ground Floor",
+      "floor_1": "1st Floor",
+      "floor_2": "2nd Floor",
+      "proceed_btn": "Arrived at Destination"
+    },
+    "consent": {
+      "title": "Data Sharing Consent",
+      "description": "Please review and approve the data sharing request from Apollo City Center.",
+      "share_records": "Share Health Records (ABHA)",
+      "share_vitals": "Share Real-time Vitals",
+      "share_location": "Share Indoor Location",
+      "sign_here": "Sign Here",
+      "clear_sign": "Clear",
+      "accept_btn": "Accept & Share",
+      "decline_btn": "Decline"
+    }
+  },
+  "hi": {
+    "common": {
+      "hospital_name": "आरोग्य-डायनामिक अस्पताल",
+      "loading": "MCP नेटवर्क से जुड़ रहा है...",
+      "success": "सफलता",
+      "error": "त्रुटि हुई",
+      "back": "वापस",
+      "tab_home": "होम",
+      "tab_surface": "केयर सरफेस"
+    },
+    "home": {
+      "title": "अस्पताल प्रबंधन डैशबोर्ड",
+      "subtitle": "केंद्रीय कियोस्क अवलोकन",
+      "welcome": "आरोग्य-डायनामिक अगली पीढ़ी के अस्पताल नेटवर्क में आपका स्वागत है।",
+      "start_btn": "केयर सरफेस पर जाएं"
+    },
+    "scan": {
+      "title": "आरोग्य-डायनामिक में आपका स्वागत है",
+      "subtitle": "लिक्विड केयर सरफेस इंटरफेस",
+      "instruction": "अपनी यात्रा शुरू करने के लिए अपना आभा (ABHA) क्यूआर कोड स्कैन करें",
+      "simulate_btn": "क्यूआर स्कैन का अनुकरण करें"
+    },
+    "triage": {
+      "title": "रोगी ट्राइएज प्रोफाइल",
+      "vitals": "रीयल-टाइम विटल्स",
+      "bp": "रक्तचाप",
+      "hr": "हृदय गति",
+      "temp": "तापमान",
+      "spo2": "ऑक्सीजन स्तर (SpO2)",
+      "allergies": "ज्ञात एलर्जी",
+      "medications": "वर्तमान दवाएं",
+      "recommendation": "एजेंट की सिफारिश",
+      "proceed_btn": "नेविगेशन के लिए आगे बढ़ें"
+    },
+    "navigate": {
+      "title": "अस्पताल नेविगेशन",
+      "select_dest": "गंतव्य चुनें",
+      "current_loc": "वर्तमान स्थान: प्रवेश द्वार",
+      "floor_0": "भूतल",
+      "floor_1": "पहली मंजिल",
+      "floor_2": "दूसरी मंजिल",
+      "proceed_btn": "गंतव्य पर पहुंच गए"
+    },
+    "consent": {
+      "title": "डेटा साझा करने की सहमति",
+      "description": "कृपया अपोलो सिटी सेंटर से डेटा साझा करने के अनुरोध की समीक्षा करें और उसे स्वीकृति दें।",
+      "share_records": "स्वास्थ्य रिकॉर्ड साझा करें (आभा)",
+      "share_vitals": "रीयल-टाइम विटल्स साझा करें",
+      "share_location": "इनडोर स्थान साझा करें",
+      "sign_here": "यहां हस्ताक्षर करें",
+      "clear_sign": "साफ़ करें",
+      "accept_btn": "स्वीकार करें और साझा करें",
+      "decline_btn": "अस्वीकार करें"
+    }
+  },
+  "te": {
+    "common": {
+      "hospital_name": "ఆరోగ్య-డైనమిక్ ఆసుపత్రి",
+      "loading": "MCP నెట్‌వర్క్‌కు కనెక్ట్ అవుతోంది...",
+      "success": "విజయం",
+      "error": "లోపం ఏర్పడింది",
+      "back": "వెనుకకు",
+      "tab_home": "హోమ్",
+      "tab_surface": "కేర్ సర్ఫేస్"
+    },
+    "home": {
+      "title": "ఆసుపత్రి నిర్వహణ డాష్‌బోర్డ్",
+      "subtitle": "సెంట్రల్ కియోస్క్ అవలోకనం",
+      "welcome": "ఆరోగ్య-డైనమిక్ తదుపరి తరం ఆసుపత్రి నెట్‌వర్క్‌కు స్వాగతం.",
+      "start_btn": "కేర్ సర్ఫేస్‌కు వెళ్లండి"
+    },
+    "scan": {
+      "title": "ఆరోగ్య-డైనమిక్ కు స్వాగతం",
+      "subtitle": "లిక్విడ్ కేర్ సర్ఫేస్ ఇంటర్‌ఫేస్",
+      "instruction": "మీ ప్రయాణాన్ని ప్రారంభించడానికి మీ ABHA QR కోడ్‌ని స్కాన్ చేయండి",
+      "simulate_btn": "QR స్కాన్‌ను అనుకరించండి"
+    },
+    "triage": {
+      "title": "రోగి ట్రియాజ్ ప్రొఫైల్",
+      "vitals": "నిజ-సమయ ప్రాణాధారాలు",
+      "bp": "రక్తపోటు",
+      "hr": "గుండె వేగం",
+      "temp": "ఉష్ణోగ్రత",
+      "spo2": "ఆక్సిజన్ స్థాయి (SpO2)",
+      "allergies": "తెలిసిన అలెర్జీలు",
+      "medications": "ప్రస్తుత మందులు",
+      "recommendation": "ఏజెంట్ సిఫార్సు",
+      "proceed_btn": "నావిగేషన్‌కు కొనసాగండి"
+    },
+    "navigate": {
+      "title": "ఆసుపత్రి నావిగేషన్",
+      "select_dest": "గమ్యాన్ని ఎంచుకోండి",
+      "current_loc": "ప్రస్తుత స్థానం: ప్రవేశ ద్వారం",
+      "floor_0": "గ్రౌండ్ ఫ్లోర్",
+      "floor_1": "1వ అంతస్తు",
+      "floor_2": "2వ అంతస్తు",
+      "proceed_btn": "గమ్యస్థానానికి చేరుకున్నారు"
+    },
+    "consent": {
+      "title": "డేటా భాగస్వామ్య సమ్మతి",
+      "description": "దయచేసి అపోలో సిటీ సెంటర్ నుండి డేటా భాగస్వామ్య అభ్యర్థనను సమీక్షించి ఆమోదించండి.",
+      "share_records": "ఆరోగ్య రికార్డులను పంచుకోండి (ABHA)",
+      "share_vitals": "నిజ-సమయ ప్రాణాధారాలను పంచుకోండి",
+      "share_location": "ఇండోర్ స్థానాన్ని పంచుకోండి",
+      "sign_here": "ఇక్కడ సంతకం చేయండి",
+      "clear_sign": "క్లియర్ చేయండి",
+      "accept_btn": "అంగీకరించండి & భాగస్వామ్యం చేయండి",
+      "decline_btn": "తిరస్కరించండి"
+    }
+  }
+}

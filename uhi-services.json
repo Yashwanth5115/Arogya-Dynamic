@@ -1,0 +1,56 @@
+{
+  "catalog": {
+    "hospitals": [
+      {
+        "id": "HOSP-001",
+        "name": "Apollo City Center",
+        "location": "Sector 44, Gurgaon",
+        "departments": [
+          {
+            "id": "DEPT-CARDIO",
+            "name": "Cardiology",
+            "code": "CARDIOLOGY",
+            "floor": 2,
+            "doctors": [
+              {
+                "id": "DOC-101",
+                "name": "Dr. Ramesh Gupta",
+                "specialty": "Interventional Cardiologist",
+                "experience_years": 15,
+                "consultation_fee": 1500,
+                "next_available_slot": "2026-05-09T10:30:00Z",
+                "hpr_id": "HPR-998877"
+              },
+              {
+                "id": "DOC-102",
+                "name": "Dr. Sneha Reddy",
+                "specialty": "Cardiologist",
+                "experience_years": 8,
+                "consultation_fee": 1200,
+                "next_available_slot": "2026-05-09T11:00:00Z",
+                "hpr_id": "HPR-665544"
+              }
+            ]
+          },
+          {
+            "id": "DEPT-EMERGENCY",
+            "name": "Emergency Room",
+            "code": "EMERGENCY",
+            "floor": 0,
+            "doctors": [
+              {
+                "id": "DOC-201",
+                "name": "Dr. Anil Sharma",
+                "specialty": "Emergency Medicine",
+                "experience_years": 10,
+                "consultation_fee": 2000,
+                "next_available_slot": "Immediate",
+                "hpr_id": "HPR-112233"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

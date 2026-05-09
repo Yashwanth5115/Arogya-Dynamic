@@ -1,0 +1,55 @@
+{
+  "hospital_id": "HOSP-001",
+  "timestamp": "2026-05-09T09:15:00Z",
+  "inventory": {
+    "beds": {
+      "emergency": {
+        "total": 20,
+        "occupied": 18,
+        "available": 2,
+        "status": "CRITICAL"
+      },
+      "icu": {
+        "total": 50,
+        "occupied": 45,
+        "available": 5,
+        "status": "WARNING"
+      },
+      "general_ward": {
+        "total": 200,
+        "occupied": 150,
+        "available": 50,
+        "status": "NORMAL"
+      },
+      "cardiology_ward": {
+        "total": 30,
+        "occupied": 22,
+        "available": 8,
+        "status": "NORMAL"
+      }
+    },
+    "equipment": {
+      "ventilators": {
+        "total": 40,
+        "in_use": 35,
+        "available": 5
+      },
+      "defibrillators": {
+        "total": 15,
+        "in_use": 2,
+        "available": 13
+      },
+      "wheelchairs": {
+        "total": 50,
+        "available_at_entrance": 12
+      }
+    }
+  },
+  "locations": {
+    "entrance": { "floor": 0, "x": 0, "z": 10, "type": "entry" },
+    "emergency": { "floor": 0, "x": -20, "z": 0, "type": "department" },
+    "pharmacy": { "floor": 0, "x": 20, "z": 0, "type": "department" },
+    "cardiology": { "floor": 2, "x": -15, "z": -15, "type": "department" },
+    "icu": { "floor": 2, "x": 15, "z": -15, "type": "department" }
+  }
+}

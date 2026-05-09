@@ -1,0 +1,67 @@
+{
+  "profile": {
+    "abha_number": "12-3456-7890-1234",
+    "name": "Arjun Kumar",
+    "gender": "M",
+    "dob": "1988-05-14",
+    "blood_group": "O+",
+    "contact": {
+      "mobile": "+91-9876543210",
+      "email": "arjun.k@example.com"
+    }
+  },
+  "clinical_data": {
+    "vitals": {
+      "blood_pressure": "135/85",
+      "heart_rate": 92,
+      "temperature_celsius": 38.2,
+      "spo2": 96,
+      "timestamp": "2026-05-09T09:00:00Z"
+    },
+    "allergies": [
+      {
+        "substance": "Penicillin",
+        "severity": "High",
+        "reaction": "Anaphylaxis"
+      },
+      {
+        "substance": "Peanuts",
+        "severity": "Moderate",
+        "reaction": "Hives"
+      }
+    ],
+    "current_medications": [
+      {
+        "name": "Metformin",
+        "dosage": "500mg",
+        "frequency": "Twice daily"
+      },
+      {
+        "name": "Lisinopril",
+        "dosage": "10mg",
+        "frequency": "Once daily"
+      }
+    ],
+    "past_conditions": [
+      "Type 2 Diabetes",
+      "Hypertension"
+    ],
+    "past_surgeries": [
+      {
+        "procedure": "Appendectomy",
+        "year": 2015
+      }
+    ],
+    "family_history": [
+      {
+        "relation": "Father",
+        "condition": "Coronary Artery Disease"
+      }
+    ]
+  },
+  "risk_assessment": {
+    "triage_level": "YELLOW",
+    "primary_symptom": "High Fever & Palpitations",
+    "recommended_department": "CARDIOLOGY"
+  }
+}
